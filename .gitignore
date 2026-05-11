@@ -1,2 +1,4 @@
 .DS_Store
 view/img/
+.env
+model/db.php
