@@ -1,0 +1,815 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 2-set-2018, 15.23.30
+    Author     : Davide
+*/
+
+body {
+    position: relative;
+}
+
+#mainNav {
+    min-height: 56px;
+    background-color:  #fff;
+}
+
+#mainNav .navbar-toggler {
+    font-size: 80%;
+    padding: 0.75rem;
+    color: #64a19d;
+    border: 1px solid #64a19d;
+}
+
+#mainNav .navbar-toggler:focus {
+    outline: none;
+}
+
+#mainNav .navbar-brand {
+    color: #161616;
+    font-weight: 700;
+    padding: .9rem 0;
+}
+
+#mainNav .navbar-nav .nav-item:hover {
+    color: fade (white, 80%);
+    outline: none;
+    background-color: transparent;
+}
+ 
+#mainNav .navbar-nav .nav-item:active, #mainNav .navbar-nav .nav-item:focus {
+    outline: none;
+    background-color: transparent;
+}
+
+@media (min-width: 992px) {
+    #mainNav {
+        padding-top: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+        background-color: transparent;
+        transition: background-color 0.3s ease-in-out;
+    }
+    #mainNav .navbar-brand {
+        padding: .5rem 0;
+        color: rgba(255, 255, 255, 0.5);
+    }
+    #mainNav .nav-link {
+        transition: none;
+        padding: 2rem 1.5rem;
+        color: rgba(255, 255, 255, 0.5);
+    }
+    #mainNav .nav-link:hover {
+        color: rgba(255, 255, 255, 0.75);
+    }
+    #mainNav .nav-link:active {
+        color: white;
+    }
+    #mainNav.navbar-shrink {
+        background-color: #fff;
+    }
+    #mainNav.navbar-shrink .navbar-brand {
+        color: #161616;
+    }
+    #mainNav.navbar-shrink .nav-link {
+        color: #161616;
+        padding: 1.5rem 1.5rem 1.25rem;
+        border-bottom: 0.25rem solid transparent;
+    }
+    #mainNav.navbar-shrink .nav-link:hover {
+        color: #64a19d;
+    }
+    #mainNav.navbar-shrink .nav-link:active {
+        color: #467370;
+    }
+    #mainNav.navbar-shrink .nav-link.active {
+        color: #64a19d;
+        outline: none;
+        border-bottom: 0.25rem solid #64a19d;
+    }
+}
+
+
+/*Parte di css scritta da me */
+.head {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 55rem;
+    padding: 15rem 1rem;
+    background: linear-gradient(to bottom, rgba(22, 22, 22, 0.1) 0%, rgba(22, 22, 22, 0.5) 75%, #161616 100%), url("../img/orologiobn.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.sfondo {
+    position: relative;
+    width: 100%;
+    height:15rem;
+    background: linear-gradient(to bottom, rgba(22, 22, 22, 0.1) 0%, rgba(22, 22, 22, 0.5) 75%, #161616 100%), url("../img/headimg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.sfondofinale {
+    position: relative;
+    width: 100%;
+    height:20rem;
+    /*   background: linear-gradient(to bottom, rgba(22, 22, 22, 0.1) 0%, rgba(22, 22, 22, 0.5) 75%, #161616 100%), url("../img/headimg.jpg");
+    background: linear-gradient(to bottom,rgba(22,22,22,.1) 0,rgba(22,22,22,.5) 75%,#161616 100%),url(../img/headimg.jpg);
+    */
+    background-image: linear-gradient(rgba(22,22,22,.1)0%, rgba(22,22,22,.6) 15%, #161616 82%),url(../img/headimg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.lab {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 40rem;
+    padding: 100px;
+    background: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+.contatti {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 25rem;
+    padding: 100px;
+    background-color: #f8f9fa; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+.prodotti {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 25rem;
+    padding: 15rem 0;
+    background: #64a19d;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+.address{
+    text-align: left;
+    padding: 0 0 0 2rem;
+    border-left: .5rem solid #64a19d;
+}
+
+.align-contentleft{
+    text-align: center;   
+}
+
+
+
+.header-shop{
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 30rem;
+    background:  #fff    ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    padding-top: 5rem;
+
+}
+
+
+.navbar-shop{
+    position: relative;
+    width: 100%;
+    height: 70px;
+    background: #c6c8ca;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+
+
+}
+
+
+.header-c{
+    position: relative;
+    width: 100%;
+    height: 13rem;
+    background: linear-gradient(to bottom, rgba(22, 22, 22, 0.1) 0%, rgba(22, 22, 22, 0.5) 75%, #161616 100%), url("../img/sfondoorologiobn.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+.body-c {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 50rem;
+    padding: 5rem;
+    background: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+.sfondo-c {
+    position: relative;
+    width: 100%;
+    height:20rem;
+    /*  background: linear-gradient(to bottom, rgba(22, 22, 22, 0.1) 0%, rgba(22, 22, 22, 0.5) 75%, #161616 100%), url("../img/sfondoorologiobn.jpeg");*/
+    background-image: linear-gradient(rgba(22,22,22,.1)0%, rgba(22,22,22,.6) 15%, #161616 82%),url("../img/sfondoorologio.jpeg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.footer {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 10rem;
+    background: #000;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+
+@font-face {
+    font-family: fontTitolo;
+    src: url(CollectionFree.otf);
+}
+@font-face {
+    font-family: fontTitolo2;
+    src: url(Fragmentcore.otf);
+}
+
+.title-index{
+    font-family: fontTitolo;
+    font-size: 12.5rem;
+    color: white;
+}
+.title-index2{
+    /*   font-family: 'Questrial', sans-serif;*/
+    font-family: fontTitolo2;
+    text-align: right;
+    font-size: 4.5rem;
+    color: white;
+}
+.title-body{
+    font-family: fontTitolo2;
+    text-align: right;
+    font-size: 2.5rem;
+
+}
+
+.alert-message{
+    height: 34px;
+    padding: 0;
+    padding-left: 10px;
+    width: 70%;
+    margin: 10px 0;
+}
+
+.text-center{
+    text-align: center;
+    padding: 5px;
+    width: 100%;
+
+}
+
+.card > hr.dividing_element {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block; /* Assicura che il comportamento di blocco sia mantenuto */
+    width: 50px; /* Puoi usare 'width' invece di 'max-width' se necessario */
+    border-width: 3px;
+    border-color: #64a19d;
+}
+
+hr.dividing_element {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block; /* Assicura che il comportamento di blocco sia mantenuto */
+    width: 50px; /* Puoi usare 'width' invece di 'max-width' se necessario */
+    border-width: 3px;
+    border-color: #64a19d;
+}
+/*
+.dividing_element{
+   
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    max-width: 50px;
+    border-width: 3px;
+    border-color: #64a19d;
+    text-align: center;
+    
+}*/
+
+.service_box{
+    margin-top: 50px;  
+    max-width: 400px;
+    display: inline-block;
+}
+
+.service_box h5{
+    margin-top: 10px;  
+
+}
+.material-icons.md-48 { font-size: 48px; }
+.material-icons.color{
+    color: #64a19d;
+}
+
+.compra{
+    color:red;
+}
+
+.corpoareaclienti{
+    margin-top: 10px; 
+}
+
+a.servizi {
+    color: black;
+    text-decoration: none;
+
+
+}
+
+a.servizi:hover, a.servizi:focus, a.servizi:active { border-bottom: 1px solid;
+                                                     border-color:#64a19d; }
+
+
+.iconawishlist{
+    top: 50px; 
+    left: 50px;
+}
+.card{
+    overflow: hidden;
+
+}
+.card:hover span { display: block;
+}
+.card span { 
+    /* ... */
+    display: none; 
+
+
+}
+
+.card span:checked{ color: red;
+}
+
+.wishbutton {
+    max-height: 38px;
+
+    margin-left: 20px;
+}
+
+.wishbutton:active{
+    background-color: yellow;
+}
+
+#navclienti{
+    border-left: #64a19d solid 1px;
+    padding-left: 30px;
+}
+
+
+
+
+.bg-black {
+    padding: 3rem 0;
+    background-color: #161616!important;
+
+}
+
+
+
+.btncolor{
+    color:white ;
+    border-color: #64a19d;
+    background-color: #64a19d;
+
+}
+.btncolor:hover{
+    background-color: rgb(100,161,157,0.8);
+    border-color: white;
+color: white;
+}
+
+/* Styling for the iframe */
+.map-iframe {
+    min-width: 100%;
+    min-height: 400px;
+    /* border-left: 1px solid #64a19d; */
+    /* border-bottom: 2px solid #64a19d; */
+}
+
+.btncolor a:active{position: relative;
+                   top: 1px;
+                   color: white;
+                   border-color: #64a19d;
+                   background-color: rgb(100,161,157,0.8);}
+
+.btncolor:active {
+    position: relative;
+    top: 1px;
+    color: white;
+    border-color: #64a19d;
+    background-color: rgb(100,161,157,0.8);
+}
+
+.titolologin{
+     font-family: fontTitolo2;
+    text-align: center;
+    font-size: 2.5rem;
+    padding: 1.5rem;
+    padding-bottom: 0;
+}
+
+
+
+
+
+
+/* FINE CSS INZIO CHAGPT*/
+/* Stile generale della navbar */
+/* Miglioramento del layout e del design delle box */
+/* Contenitore principale */
+.service_container {
+    display: flex;
+    flex-direction: column; /* Disposizione verticale */
+    align-items: center; /* Centrare gli elementi */
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+.service_container2 {
+    display: flex;
+    flex-direction: column; /* Disposizione verticale */
+   
+   
+    
+  
+}
+
+/* Singole box di servizio */
+.service_box {
+    display: flex;
+    align-items: center; /* Allinea verticalmente il contenuto */
+    justify-content: center; /* Centra il contenuto */
+    background: #fff;
+    padding: 10px 20px; /* Dimensioni ridotte */
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+    margin: 10px 0; /* Spaziatura tra le box */
+    width: 100%; /* Occupa l'intera larghezza del contenitore */
+    max-width: 200px; /* Imposta una larghezza massima */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service_box:hover {
+    transform: translateY(-3px); /* Effetto leggero */
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Testo e icone */
+.service_box h6 {
+    margin-top: 8px;
+    font-weight: 600;
+    font-size: 0.8rem; /* Ridotto per adattarsi alla box */
+    margin-left: 10px; /* Spazio tra l'icona e il testo */
+}
+
+.material-icons.md-48 {
+    font-size: 28px; /* Ridotto per adattarsi alla box */
+    color: #64a19d;
+}
+
+/* Contenitore interno per allineamento verticale */
+.service_box div {
+    display: flex;
+    flex-direction: row; /* Disposizione orizzontale di icona e testo */
+    align-items: center; /* Allinea verticalmente l'icona e il testo */
+}
+
+
+
+
+
+
+
+
+/* Contenitore principale del form */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Titolo del form */
+.form-container h3 {
+    color: #64A09D;
+    margin-bottom: 20px;
+}
+
+/* Linea divisoria */
+/*.dividing_element {
+    border: 0;
+    height: 1px;
+    background: #64A09D;
+    margin-bottom: 20px;
+}*/
+
+/* Gruppo di input */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label degli input */
+.form-group label {
+    font-weight: bold;
+    color: #333333;
+}
+
+/* Input e textarea */
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333333;
+    background-color: #f9f9f9;
+}
+
+/* Placeholder degli input */
+.form-control::placeholder {
+    color: #bbbbbb;
+}
+
+/* Testo descrittivo */
+.form-text {
+    font-size: 12px;
+    color: #888888;
+}
+
+/* Bottone di invio */
+.btn-primary {
+    background-color: #64A09D;
+    border-color: #64A09D;
+    color: #ffffff;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #4f8d89;
+}
+/* Contenitore del messaggio di conferma */
+.confirmation-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Titolo del messaggio di conferma */
+.confirmation-title {
+    color: #64A09D;
+    margin-bottom: 20px;
+}
+
+/* Testo del messaggio di conferma */
+.confirmation-text {
+    font-size: 16px;
+    color: #333333;
+    margin-top: 20px;
+}
+
+
+
+
+
+
+/* Contenitore dei dettagli dell'account */
+.account-details-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Titolo dei dettagli dell'account */
+.account-title {
+    color: #64A09D;
+    margin-bottom: 20px;
+}
+
+/* Etichette delle informazioni */
+.info-label {
+    font-size: 18px;
+    color: #333333;
+    margin-top: 20px;
+}
+
+/* Valori delle informazioni */
+.info-value {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+/* Pulsante di eliminazione */
+.delete-button {
+    margin-top: 30px;
+    margin:auto;
+    display: block;
+    width: 30%;
+    font-size: 16px;
+    color: #ea1313;
+    background-color: #FFFFFF;
+    border:1px solid #c0392b;
+    
+  /*  border: none;*/
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+    background-color: #c0392b;
+}
+
+
+
+
+
+
+
+
+/* Stile per la tabella degli ordini */
+.table {
+    background-color: #ffffff;
+    border-collapse: separate;
+    border-spacing: 0 15px;
+}
+
+.table-header {
+   /* background-color: #64A09D;
+    color: white;*/
+    color: black;
+}
+
+.order-row {
+    background-color: #F7F7F7;
+}
+
+.order-row th,
+.order-row td {
+    padding: 15px;
+    border-bottom: 2px solid #E5E5E5;
+}
+
+/* Contenitore dei dettagli */
+.details-container {
+    padding: 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-top: none;
+}
+
+.details-title {
+    color: #64A09D;
+    margin-bottom: 10px;
+}
+
+/* Lista dei prodotti */
+.list-group {
+    margin-top: 10px;
+}
+
+.list-group-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: none;
+}
+
+.product-img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+
+.product-info {
+    flex-grow: 1;
+}
+
+.product-description {
+    color: #888;
+}
+
+.product-price {
+    color: #64A09D;
+}
+
+
+
+.client-icon {
+    margin-bottom: 15px; /* Margine inferiore per distanziare l'icona dal testo */
+}
+
+.icon {
+    width: 40px; /* Larghezza dell'icona */
+    height: 40px; /* Altezza dell'icona */
+   
+}
+
+.account-info {
+    margin-bottom: 20px; /* Spazio tra le informazioni dell'account e il pulsante */
+}
+
+
+.btn-custom {
+    border-color:   #65A09D;
+    color: #65A09D;
+}
+
+.btn-custom:hover {
+    background-color: #558b88; /* Colore leggermente più scuro al passaggio del mouse */
+}
+
+.d-flex {
+    display: flex;
+}
+
+.mx-2 {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.btn-action {
+    margin-right: 10px; /* Aggiungi margine tra i pulsanti */
+}
+
+
+
+
+/* css per animazione icona carrello  */
+
+.cart-icon-check {
+    animation: bounce 0.5s forwards;
+}
+
+@keyframes bounce {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
